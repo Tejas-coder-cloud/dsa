@@ -14,7 +14,6 @@ int maximum_frequency(vector<int> &arr)
         {
             maxAns=arr[i];
         }
-        break;
     }
     return maxAns;
 }
