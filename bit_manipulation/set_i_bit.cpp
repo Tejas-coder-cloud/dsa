@@ -24,12 +24,12 @@ int main()
     cin>>n;
     cout<<" Enter the ith position: ";
     cin>>i;
-    cout<<"The "<<i<<" th bit is set: "<<(n&(1<<i)!=0?1:0)<<endl;
+    cout<<"The "<<i<<" th bit is set: "<<((n&(1<<i))!=0?1:0)<<endl;
     cout<<"Setting the  "<<i<<" th bit: "<<(n|(1<<i))<<endl;
     cout<<"Clearing the "<<i<<" th bit: "<<(n&~(1<<i))<<endl;
     cout<<"Toggling the "<<i<<" th bit: "<<(n^(1<<i))<<endl;
     cout<<"Removing  the last set  bit: "<<(n&(n-1))<<endl;
-    cout<<"Checking if a power of 2 : "<<(n&(n-1)==0?1:0)<<endl;
+    cout<<"Checking if a power of 2 : "<<(((n&(n-1))==0)?1:0)<<endl;
     cout<<"Counting the number of set bits : "<<countSetBits(n)<<endl;
     return 0;
 }
